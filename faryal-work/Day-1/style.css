@@ -1,0 +1,42 @@
+*{
+    box-sizing:border-box;
+    margin: 0;
+    padding: 0;  
+}
+
+body {
+      display: flex;
+      justify-content: center;
+      align-items: center;  
+      height: 100vh;         
+      flex-direction: column;    
+    }
+
+button{
+    padding: 15px 30px;
+    background: blueviolet;
+    border-radius: 5px;
+    transition: 2s ; 
+    cursor: pointer;   
+}
+
+button:hover {
+  background: aqua;
+  transform: scale(1.2);
+}
+
+.imgg{
+         display: block; 
+        margin: 50px auto;
+        width: 50%;
+        transition: 1s ;
+        cursor: pointer;
+        display: flex;                  
+      justify-content: center;        
+      align-items: center;
+}
+
+.imgg:hover {
+  transform: scale(1.1);
+}
+
