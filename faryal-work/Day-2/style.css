@@ -27,7 +27,7 @@ h1{
     height: 550px;
     box-shadow: 0px 0px 3px #eb0e58;
     margin: auto;
-    margin-top: 60px;
+    margin-top: 40px;
     position: relative;
    overflow: hidden;
 }
@@ -49,16 +49,16 @@ h1{
   display: flex;
   justify-content: space-between;
   transform: translateY(-50%);
-  padding: 0 15px;
+  padding: 0 11px;
   pointer-events: none;  /* arrows container doesn’t block clicks */
 }
 
 .arrows span {
-  font-size: 40px;
+  font-size: 30px;
   color: white;
   cursor: pointer;
   background: rgba(0, 0, 0, 0.4);
-  padding: 8px 14px;
+  padding: 0px 11px;
   border-radius: 50%;
   transition: 0.3s;
   pointer-events: all;   /* allow clicking on arrows */
@@ -70,6 +70,6 @@ h1{
 }
 
 .arrowss span {
-  font-size: 40px;
+  font-size: 30px;
   color: white;
 }
